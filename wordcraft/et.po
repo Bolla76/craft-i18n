@@ -7320,8 +7320,11 @@ msgstr "Struktuurid"
 msgid "Studio cover"
 msgstr "Stuudio esileht"
 
+msgid "Studio handbook"
+msgstr "Stuudio käsiraamat"
+
 msgid "Studio handbook (sample)"
-msgstr "Stuudio käsiraamat (näidis)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Stiili alus:"

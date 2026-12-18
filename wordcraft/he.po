@@ -7320,8 +7320,11 @@ msgstr "מבנים"
 msgid "Studio cover"
 msgstr "כריכת סטודיו"
 
+msgid "Studio handbook"
+msgstr "מדריך הסטודיו"
+
 msgid "Studio handbook (sample)"
-msgstr "מדריך הסטודיו (דוגמה)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "סגנון מבוסס על:"

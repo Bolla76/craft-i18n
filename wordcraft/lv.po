@@ -7320,8 +7320,11 @@ msgstr "Struktūras"
 msgid "Studio cover"
 msgstr "Studijas vāks"
 
+msgid "Studio handbook"
+msgstr "Studijas rokasgrāmata"
+
 msgid "Studio handbook (sample)"
-msgstr "Studijas rokasgrāmata (paraugs)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Stils balstīts uz:"

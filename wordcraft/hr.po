@@ -7320,8 +7320,11 @@ msgstr "Strukture"
 msgid "Studio cover"
 msgstr "Naslovnica studija"
 
+msgid "Studio handbook"
+msgstr "Priručnik studija"
+
 msgid "Studio handbook (sample)"
-msgstr "Priručnik studija (uzorak)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Stil temeljen na:"

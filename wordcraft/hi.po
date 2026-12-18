@@ -7320,8 +7320,11 @@ msgstr "संरचनाएँ"
 msgid "Studio cover"
 msgstr "स्टूडियो कवर"
 
+msgid "Studio handbook"
+msgstr "स्टूडियो हैंडबुक"
+
 msgid "Studio handbook (sample)"
-msgstr "स्टूडियो हैंडबुक (नमूना)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "शैली इस पर आधारित:"

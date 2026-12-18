@@ -7320,8 +7320,11 @@ msgstr "Δομές"
 msgid "Studio cover"
 msgstr "Εξώφυλλο Studio"
 
+msgid "Studio handbook"
+msgstr "Εγχειρίδιο Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "Εγχειρίδιο Studio (δείγμα)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Στυλ με βάση:"

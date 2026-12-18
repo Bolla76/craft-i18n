@@ -7320,8 +7320,11 @@ msgstr "Estructuras"
 msgid "Studio cover"
 msgstr "Portada de Studio"
 
+msgid "Studio handbook"
+msgstr "Manual de Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "Manual de Studio (ejemplo)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Estilo basado en:"

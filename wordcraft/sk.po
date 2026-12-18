@@ -7614,8 +7614,11 @@ msgstr "Štruktúry"
 msgid "Studio cover"
 msgstr "Obal štúdia"
 
+msgid "Studio handbook"
+msgstr "Príručka štúdia"
+
 msgid "Studio handbook (sample)"
-msgstr "Príručka štúdia (ukážka)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Štýl založený na:"

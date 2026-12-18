@@ -7320,8 +7320,11 @@ msgstr "Cấu trúc"
 msgid "Studio cover"
 msgstr "Bìa Studio"
 
+msgid "Studio handbook"
+msgstr "Sổ tay Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "Sổ tay Studio (mẫu)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Kiểu dựa trên:"

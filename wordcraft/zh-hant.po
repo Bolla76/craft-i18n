@@ -7320,8 +7320,11 @@ msgstr "結構"
 msgid "Studio cover"
 msgstr "工作室封面"
 
+msgid "Studio handbook"
+msgstr "工作室手冊"
+
 msgid "Studio handbook (sample)"
-msgstr "工作室手冊（範例）"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "樣式依據："

@@ -7320,8 +7320,11 @@ msgstr "구조"
 msgid "Studio cover"
 msgstr "스튜디오 표지"
 
+msgid "Studio handbook"
+msgstr "스튜디오 핸드북"
+
 msgid "Studio handbook (sample)"
-msgstr "스튜디오 핸드북 (샘플)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "기준 스타일:"

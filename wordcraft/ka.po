@@ -7320,6 +7320,9 @@ msgstr "სტრუქტურები"
 msgid "Studio cover"
 msgstr "სტუდიის ყდა"
 
+msgid "Studio handbook"
+msgstr ""
+
 msgid "Studio handbook (sample)"
 msgstr "სტუდიის სახელმძღვანელო (ნიმუში)"
 

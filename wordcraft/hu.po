@@ -7320,8 +7320,11 @@ msgstr "Szerkezetek"
 msgid "Studio cover"
 msgstr "Studio-borító"
 
+msgid "Studio handbook"
+msgstr "Studio-kézikönyv"
+
 msgid "Studio handbook (sample)"
-msgstr "Studio-kézikönyv (minta)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Alapstílus:"

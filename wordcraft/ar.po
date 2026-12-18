@@ -7357,8 +7357,11 @@ msgstr "البنى"
 msgid "Studio cover"
 msgstr "غلاف الاستوديو"
 
+msgid "Studio handbook"
+msgstr "دليل الاستوديو"
+
 msgid "Studio handbook (sample)"
-msgstr "دليل الاستوديو (نموذج)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "النمط مبني على:"

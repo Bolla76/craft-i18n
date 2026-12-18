@@ -7320,8 +7320,11 @@ msgstr "ساختارها"
 msgid "Studio cover"
 msgstr "جلد Studio"
 
+msgid "Studio handbook"
+msgstr "کتاب راهنمای Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "کتاب راهنمای Studio (نمونه)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "سبک بر پایهٔ:"

@@ -7320,8 +7320,11 @@ msgstr "Yapılar"
 msgid "Studio cover"
 msgstr "Stüdyo kapağı"
 
+msgid "Studio handbook"
+msgstr "Stüdyo el kitabı"
+
 msgid "Studio handbook (sample)"
-msgstr "Stüdyo el kitabı (örnek)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Temel alınan stil:"

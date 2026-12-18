@@ -7320,8 +7320,11 @@ msgstr "Struktur"
 msgid "Studio cover"
 msgstr "Sampul Studio"
 
+msgid "Studio handbook"
+msgstr "Buku Panduan Studio"
+
 msgid "Studio handbook (sample)"
-msgstr "Buku Panduan Studio (contoh)"
+msgstr ""
 
 msgid "Style based on:"
 msgstr "Gaya berdasarkan:"
