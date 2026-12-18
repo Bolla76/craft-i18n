@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Cột cuối cùng"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Sửa đổi lần cuối"
+
 msgid "Last Name"
 msgstr "Họ"
 
@@ -8712,6 +8716,12 @@ msgstr "Không tìm thấy {name}."
 msgid "{n} entries marked."
 msgstr "{n} mục được đánh dấu."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} giờ trước"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8730,12 @@ msgstr "{n} dòng"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} phút trước"
 
 msgid "{n} pt"
 msgstr "{n} pt"

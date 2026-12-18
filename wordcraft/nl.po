@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Laatste kolom"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Laatst gewijzigd"
+
 msgid "Last Name"
 msgstr "Achternaam"
 
@@ -8712,6 +8716,13 @@ msgstr "{name} is niet gevonden."
 msgid "{n} entries marked."
 msgstr "{n} items gemarkeerd."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} uur geleden"
+msgstr[1] "{n} uur geleden"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8731,13 @@ msgstr "{n} regels"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} min geleden"
+msgstr[1] "{n} min geleden"
 
 msgid "{n} pt"
 msgstr "{n} pt"

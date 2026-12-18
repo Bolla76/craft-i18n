@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Ultima coloană"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Ultima modificare"
+
 msgid "Last Name"
 msgstr "Nume de familie"
 
@@ -8712,6 +8716,14 @@ msgstr "{name} nu a fost găsit."
 msgid "{n} entries marked."
 msgstr "{n} intrări marcate."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "acum {n} h"
+msgstr[1] "acum {n} h"
+msgstr[2] "acum {n} h"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8732,14 @@ msgstr "{n} rânduri"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "acum {n} min"
+msgstr[1] "acum {n} min"
+msgstr[2] "acum {n} min"
 
 msgid "{n} pt"
 msgstr "{n} pt"

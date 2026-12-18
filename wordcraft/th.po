@@ -3999,6 +3999,9 @@ msgstr ""
 msgid "Last Column"
 msgstr ""
 
+msgid "Last Modified"
+msgstr ""
+
 msgid "Last Name"
 msgstr ""
 
@@ -8712,6 +8715,11 @@ msgstr ""
 msgid "{n} entries marked."
 msgstr ""
 
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] ""
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8728,11 @@ msgstr ""
 
 msgid "{n} MB"
 msgstr ""
+
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] ""
 
 msgid "{n} pt"
 msgstr ""

@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Τελευταία στήλη"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Τελευταία τροποποίηση"
+
 msgid "Last Name"
 msgstr "Επώνυμο"
 
@@ -8712,6 +8716,13 @@ msgstr "Το {name} δεν βρέθηκε."
 msgid "{n} entries marked."
 msgstr "{n} καταχωρήσεις επισημάνθηκαν."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "πριν από {n} ώρα"
+msgstr[1] "πριν από {n} ώρες"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8731,13 @@ msgstr "{n} γραμμές"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "πριν από {n} λεπτό"
+msgstr[1] "πριν από {n} λεπτά"
 
 msgid "{n} pt"
 msgstr "{n} pt"

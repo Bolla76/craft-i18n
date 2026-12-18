@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Kolom Terakhir"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Terakhir Diubah"
+
 msgid "Last Name"
 msgstr "Nama Belakang"
 
@@ -8712,6 +8716,12 @@ msgstr "{name} tidak ditemukan."
 msgid "{n} entries marked."
 msgstr "{n} entri ditandai."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} jam lalu"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8730,12 @@ msgstr "{n} baris"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} mnt lalu"
 
 msgid "{n} pt"
 msgstr "{n} pt"

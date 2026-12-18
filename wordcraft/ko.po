@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "마지막 열"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "최종 수정"
+
 msgid "Last Name"
 msgstr "성"
 
@@ -8712,6 +8716,12 @@ msgstr "{name}을(를) 찾을 수 없습니다."
 msgid "{n} entries marked."
 msgstr "항목 {n}개를 표시했습니다."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n}시간 전"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8730,12 @@ msgstr "{n}줄"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n}분 전"
 
 msgid "{n} pt"
 msgstr "{n} pt"

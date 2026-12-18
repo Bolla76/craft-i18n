@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Останній стовпець"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Остання зміна"
+
 msgid "Last Name"
 msgstr "Прізвище"
 
@@ -8712,6 +8716,14 @@ msgstr "{name} не знайдено."
 msgid "{n} entries marked."
 msgstr "Позначено елементів: {n}."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} год тому"
+msgstr[1] "{n} год тому"
+msgstr[2] "{n} год тому"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8732,14 @@ msgstr "Рядків: {n}"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} хв тому"
+msgstr[1] "{n} хв тому"
+msgstr[2] "{n} хв тому"
 
 msgid "{n} pt"
 msgstr "{n} пт"

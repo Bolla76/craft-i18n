@@ -4030,6 +4030,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "العمود الأخير"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "آخر تعديل"
+
 msgid "Last Name"
 msgstr "اسم العائلة"
 
@@ -8757,6 +8761,17 @@ msgid "{n} entries marked."
 msgstr "وُضعت علامة على {n} من الإدخالات."
 
 #, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "منذ {n} س"
+msgstr[1] "منذ {n} س"
+msgstr[2] "منذ {n} س"
+msgstr[3] "منذ {n} س"
+msgstr[4] "منذ {n} س"
+msgstr[5] "منذ {n} س"
+
+#, fuzzy
 msgid "{n} KB"
 msgstr "{n} ك.ب"
 
@@ -8766,6 +8781,17 @@ msgstr "{n} سطر"
 #, fuzzy
 msgid "{n} MB"
 msgstr "{n} م.ب"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "منذ {n} د"
+msgstr[1] "منذ {n} د"
+msgstr[2] "منذ {n} د"
+msgstr[3] "منذ {n} د"
+msgstr[4] "منذ {n} د"
+msgstr[5] "منذ {n} د"
 
 msgid "{n} pt"
 msgstr "{n} نقطة"

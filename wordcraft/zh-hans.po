@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "最后一列"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "修改日期"
+
 msgid "Last Name"
 msgstr "姓"
 
@@ -8712,6 +8716,12 @@ msgstr "未找到 {name}。"
 msgid "{n} entries marked."
 msgstr "已标记 {n} 个条目。"
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} 小时前"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8730,12 @@ msgstr "{n} 行"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} 分钟前"
 
 msgid "{n} pt"
 msgstr "{n} 磅"

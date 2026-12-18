@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "ستون آخر"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "آخرین تغییر"
+
 msgid "Last Name"
 msgstr "نام خانوادگی"
 
@@ -8712,6 +8716,13 @@ msgstr "{name} یافت نشد."
 msgid "{n} entries marked."
 msgstr "{n} مدخل علامت‌گذاری شد."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} ساعت پیش"
+msgstr[1] "{n} ساعت پیش"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8731,13 @@ msgstr "{n} خط"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} دقیقه پیش"
+msgstr[1] "{n} دقیقه پیش"
 
 msgid "{n} pt"
 msgstr "{n} pt"

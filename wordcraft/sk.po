@@ -4167,6 +4167,10 @@ msgstr "Výber lasom"
 msgid "Last Column"
 msgstr "Posledný stĺpec"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Posledná zmena"
+
 msgid "Last Name"
 msgstr "Priezvisko"
 
@@ -9084,6 +9088,14 @@ msgid "{n} entries marked."
 msgstr "Označených položiek: {n}."
 
 #, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "pred {n} h"
+msgstr[1] "pred {n} h"
+msgstr[2] "pred {n} h"
+
+#, fuzzy
 msgid "{n} KB"
 msgstr "{n} kB"
 
@@ -9093,6 +9105,14 @@ msgstr "Počet riadkov: {n}"
 #, fuzzy
 msgid "{n} MB"
 msgstr "{n} MB"
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "pred {n} min"
+msgstr[1] "pred {n} min"
+msgstr[2] "pred {n} min"
 
 msgid "{n} pt"
 msgstr "{n} b"

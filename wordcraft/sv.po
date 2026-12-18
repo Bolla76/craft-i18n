@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Sista kolumnen"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Senast ändrad"
+
 msgid "Last Name"
 msgstr "Efternamn"
 
@@ -8712,6 +8716,13 @@ msgstr "{name} hittades inte."
 msgid "{n} entries marked."
 msgstr "Märkta poster: {n}."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "för {n} h sedan"
+msgstr[1] "för {n} h sedan"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8731,13 @@ msgstr "{n} rader"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "för {n} min sedan"
+msgstr[1] "för {n} min sedan"
 
 msgid "{n} pt"
 msgstr "{n} pt"

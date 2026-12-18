@@ -3999,6 +3999,10 @@ msgstr ""
 msgid "Last Column"
 msgstr "Ultima colonna"
 
+#, fuzzy
+msgid "Last Modified"
+msgstr "Ultima modifica"
+
 msgid "Last Name"
 msgstr "Cognome"
 
@@ -8712,6 +8716,13 @@ msgstr "{name} non è stato trovato."
 msgid "{n} entries marked."
 msgstr "Voci segnate: {n}."
 
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} h ago"
+msgid_plural "{n} h ago"
+msgstr[0] "{n} h fa"
+msgstr[1] "{n} h fa"
+
 msgid "{n} KB"
 msgstr ""
 
@@ -8720,6 +8731,13 @@ msgstr "Righe: {n}"
 
 msgid "{n} MB"
 msgstr ""
+
+#, fuzzy
+msgctxt "@plural"
+msgid "{n} min ago"
+msgid_plural "{n} min ago"
+msgstr[0] "{n} min fa"
+msgstr[1] "{n} min fa"
 
 msgid "{n} pt"
 msgstr "{n} pt"
